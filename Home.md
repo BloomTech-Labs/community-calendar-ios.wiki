@@ -1,4 +1,4 @@
-<h2>Quick navigation</h2>
+## Quick navigation
 
 | Website                    | Setup                 | Docs                           |
 |----------------------------|-----------------------|--------------------------------|
@@ -12,15 +12,17 @@
 1. <a href="#about">About Community Calendar</a>
 1. <a href="#contribute">Want to contribute?</a>
 
-<a name="about" />
+<a name="about">
 <h2>Community Calendar</h2>
 
 Welcome to Community Calendar, an open-sourced iOS application made to bridge the gap between community event organizers and members of a neighborhood, built on [Apollo GraphQL][graphql] and [Auth0][auth0]. This wiki is for developers who are or would like to contribute to the Community Calendar project.
 
-<a name="contribute" />
-<h2>Want to contribute?</h2>
+<a name="contact">
 
-Check out our [[Talk to us]] page for different ways of getting in touch.
+<h2>Contact</h2>
+
+Find me in the #ios Lambda slack channel (Jordan Christensen), or contact me by email 
+ at: jordan.c4922@gmail.com if you have any questions about the project
 
 [graphql]: https://graphql.org/
 [auth0]: https://auth0.com/
